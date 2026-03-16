@@ -1,6 +1,6 @@
 import streamlit as st
-from src.data_loader import load_data
-from src.visualizations import plot_actuals
+from data_loader import load_data
+from visualizations import plot_actuals
 
 
 st.set_page_config(page_title="Inflation Nowcasting Dashboard", layout="wide")
